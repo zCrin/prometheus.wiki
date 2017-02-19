@@ -23,5 +23,5 @@ Then click on "Create a filter with this search".
 
 Check the option "Star It",  "Never send it to Spam", "Always mark it as important" and create filter.
 
-Then you can add this email address on your smartphone to recieve Prometheus' Notifications.
+Then you can add this email address on your smartphone to receive Prometheus' Notifications.
 
